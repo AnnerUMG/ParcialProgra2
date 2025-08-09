@@ -34,19 +34,19 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="ComponentFactory.Krypton.Docking">
-      <HintPath>..\..\HojaRepaso2\Libs\ComponentFactory.Krypton.Docking.dll</HintPath>
+      <HintPath>..\Libs\Libs\ComponentFactory.Krypton.Docking.dll</HintPath>
     </Reference>
     <Reference Include="ComponentFactory.Krypton.Navigator">
-      <HintPath>..\..\HojaRepaso2\Libs\ComponentFactory.Krypton.Navigator.dll</HintPath>
+      <HintPath>..\Libs\Libs\ComponentFactory.Krypton.Navigator.dll</HintPath>
     </Reference>
     <Reference Include="ComponentFactory.Krypton.Ribbon">
-      <HintPath>..\..\HojaRepaso2\Libs\ComponentFactory.Krypton.Ribbon.dll</HintPath>
+      <HintPath>..\Libs\Libs\ComponentFactory.Krypton.Ribbon.dll</HintPath>
     </Reference>
     <Reference Include="ComponentFactory.Krypton.Toolkit">
-      <HintPath>..\..\HojaRepaso2\Libs\ComponentFactory.Krypton.Toolkit.dll</HintPath>
+      <HintPath>..\Libs\Libs\ComponentFactory.Krypton.Toolkit.dll</HintPath>
     </Reference>
     <Reference Include="ComponentFactory.Krypton.Workspace">
-      <HintPath>..\..\HojaRepaso2\Libs\ComponentFactory.Krypton.Workspace.dll</HintPath>
+      <HintPath>..\Libs\Libs\ComponentFactory.Krypton.Workspace.dll</HintPath>
     </Reference>
     <Reference Include="FontAwesome.Sharp, Version=6.6.0.0, Culture=neutral, PublicKeyToken=d16d1e4e568ec10f, processorArchitecture=MSIL">
       <HintPath>..\packages\FontAwesome.Sharp.6.6.0\lib\net48\FontAwesome.Sharp.dll</HintPath>
